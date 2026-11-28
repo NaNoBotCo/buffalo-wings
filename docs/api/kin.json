@@ -1,5 +1,5 @@
 {
- "built": "2026-09-25",
+ "built": "2026-11-28",
  "edges": [
   {
    "to": "alabama-white-sauce",
@@ -4301,7 +4301,7 @@
    "to": "soy-garlic-sauce",
    "type": "sauce",
    "name": "Soy garlic sauce",
-   "as": "Brushed on instead, by shops that will not risk the crust in a bowl.",
+   "as": "Brushed on instead, by shops that keep the crust out of the bowl.",
    "rel": "contrast",
    "from": "the-toss"
   },
