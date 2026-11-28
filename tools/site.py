@@ -1081,7 +1081,6 @@ def humans_txt(recs: list[dict], cov: dict) -> str:
             "The cooks, most of them Black, who worked these pits through the night for two\n"
             "centuries and whose names came off the signs.\n\n"
             "/* SITE */\n"
-            "Stdlib Python, no dependencies, no build step, no tracking, no accounts.\n"
             "Standards: HTML, JSON-LD, llms.txt, Atom, OpenSearch, ODbL, CC BY.\n")
 
 

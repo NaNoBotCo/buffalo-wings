@@ -304,7 +304,7 @@ today: Mumbo is bottled by more than one company and sold in grocery stores, and
 - kin → fried-rice-plate (dish): What sits under the wings in the box at a Chinese-owned D.C. carryout.
 - kin → chicago-mild-sauce (style): The other city's sweet red pour, and the one this style may or may not descend from.
 - kin → buffalo (style): John Young's Buffalo shop sold mumbo wings three years before the Anchor Bar's date, which ties the two cities' origin stories together.
-- not to be confused with chicago-mild-sauce: Ask the counter what it is called. The sauce, the pour and the box are close enough that the name is the reliable difference; the history that would separate them is unresolved.
+- not to be confused with chicago-mild-sauce: The counter's name for it is the reliable difference: the sauce, the pour and the box are close; the history that would separate them is unresolved.
 - not to be confused with honey-bbq-sauce: Mumbo is sweeter and sourer than barbecue sauce and carries no smoke. A honey barbecue wing tastes of molasses and char; a mumbo wing tastes of ketchup, sugar and vinegar.
 - image: https://nanobotco.github.io/buffalo-wings/images/dc-mumbo/dc-mumbo-mumbo-sauce.jpg · CC BY-SA 2.0 · justgrimes · https://commons.wikimedia.org/wiki/File%3AMumbo_sauce.jpg
 sources: s:wp-mumbo-sauce — Mumbo sauce; s:web-boundary-stones-mumbo — Mumbo Sauce: Is It Really 'Quintessential' D.C.? (Aliyah Thompson, 7 July 2023); s:wp-american-chinese-cuisine — American Chinese cuisine; s:wp-buffalo-wing — Buffalo wing; s:this-project — Wing Country — this project's own reasoning
@@ -1699,7 +1699,7 @@ story: The trick is a pH trick. Baking powder is alkaline — the opposite of ac
 The method arrived with the appliance. Convection — a fan moving air around the food to heat it evenly — was already in home ovens, and small countertop convection ovens are now marketed as air fryers; US household ownership was reported at 36% in 2020 and estimated at 60% in 2023.
 
 *Inference —* this is the version of the wing most Americans actually cook. The fryer belongs to the bar; the oven belongs to the house, and the baking powder is what closes the gap between them.
-how: Dry the wings thoroughly. Toss with baking powder and salt — RecipeTin Eats uses 5 teaspoons of baking powder and 3/4 teaspoon of salt for 4 lb / 2 kg of wings. Rack over a tray so air reaches underneath. Bake low first, 120 °C / 250 °F for 30 minutes, to render fat and dry the skin, then raise to 220 °C / 425 °F for 40–50 minutes to cook through and brown. Sauce after the oven. Use baking powder, not baking soda; RecipeTin Eats warns in capitals that readers who have swapped them found the result "INEDIBLE".
+how: Dry the wings thoroughly. Toss with baking powder and salt — RecipeTin Eats uses 5 teaspoons of baking powder and 3/4 teaspoon of salt for 4 lb / 2 kg of wings. Rack over a tray so air reaches underneath. Bake low first, 120 °C / 250 °F for 30 minutes, to render fat and dry the skin, then raise to 220 °C / 425 °F for 40–50 minutes to cook through and brown. Sauce after the oven. The method takes baking powder, not baking soda; RecipeTin Eats reports in capitals that readers who swapped them found the result "INEDIBLE".
 today: The standard home recipe across American food sites, and the method most often reached for on Super Bowl Sunday, the second-largest American eating day after Thanksgiving. *Inference —* the recipes agree on the ratio and the two temperatures and disagree on the chemistry, which suggests the method was found by cooking rather than by explanation.
 - kin → air-fryer (fry): The countertop convection oven this method runs in when the big oven is busy.
 - kin → naked-fry (fry): The bar method this is trying to reproduce without a pot of oil.
@@ -1752,7 +1752,7 @@ story: Two accounts of the mechanism compete and both are current. In the first,
 
 Fried chicken traditions do it with dairy. Nearly all Nashville hot chicken is marinated in buttermilk, to impart flavour and to retain the meat's juices on frying.
 
-*Inference —* on a wing the payoff is small and the risk is real. A wing is mostly skin and bone with little muscle to protect, so a long soak seasons the skin, softens it, and works against the crust the whole rest of the method is chasing. The dry version — salt, rack, fridge, overnight — is the one that suits the cut, and it is also what the baking powder method is quietly doing.
+*Inference —* on a wing the payoff is small and the cost is real. A wing is mostly skin and bone with little muscle to protect, so a long soak seasons the skin, softens it, and works against the crust the whole rest of the method is chasing. The dry version — salt, rack, fridge, overnight — is the one that suits the cut, and it is also what the baking powder method is quietly doing.
 how: Wet: salt water, cold, under 24 hours, then dry the pieces thoroughly before any flour or any oil goes near them. Buttermilk instead of plain water for a chicken kitchen, which seasons and also gives flour something to grip. Dry: coarse salt over the skin, on a rack, uncovered in the fridge for several hours or overnight; the surface comes out matt and tight. Either way the wing goes into the oil dry, because water in hot oil is a hazard before it is a texture problem.
 today: Standard in Southern fried chicken kitchens and in most home wing recipes; largely absent from the Buffalo account, which describes a wing fried straight. *Tradition holds —* a Buffalo house asked about brining tends to answer that it does nothing to the wing at all before the fryer.
 - kin → dredge (fry): The step after: a brined surface is what flour grips.
@@ -1780,7 +1780,7 @@ The informal tests are older than the thermometers. A pinch of flour should sizz
 The pressure version runs a different physics. A pressure fryer is a pressure cooker filled with hot oil, so food cooks fast at high heat while keeping its water — the machine behind broasting, and behind the jojo.
 
 *Inference —* the fryer is what made the wing a bar food rather than a kitchen food. It needs no cook watching a pan, it turns out a countable portion in minutes, and it will do fries, mozzarella sticks and pizza logs out of the same oil while it waits.
-how: Bring the oil to temperature and hold it there; a basket of cold wings drops it, so fry in loads the vat can recover from. Dry the food before it goes in. Drain over the vat, not onto paper, or the crust steams itself soft. Strain solids out at the end of service — oil can be reused a few times after straining, and excessive reuse of the same oil breaks it down. Never water on an oil fire: water flashes to steam and throws burning oil in all directions, which is a slopover. Class F extinguisher, a lid, or a fire blanket; most commercial deep fryers carry automatic foam suppression.
+how: The cook brings the oil to temperature and holds it there; a basket of cold wings drops it, so loads are sized to what the vat can recover from. Food goes in dry. It drains over the vat, not onto paper, where the crust steams itself soft. Solids are strained out at the end of service — oil can be reused a few times after straining, and excessive reuse of the same oil breaks it down. Water on an oil fire flashes to steam and throws burning oil in all directions; that is a slopover. A Class F extinguisher, a lid or a fire blanket puts an oil fire out, and most commercial deep fryers carry automatic foam suppression.
 today: Fast food is one of the most common ways deep-fried food is eaten in North America, and soybean oil is a popular medium there. *Tradition holds —* a shop's oil schedule is the thing regulars notice and never name; they say the wings taste different on a Tuesday.
 - kin → frying-oil (fry): What fills it, and the choice that changes how everything out of it tastes.
 - kin → naked-fry (fry): The bare wing that meets this oil with nothing between them.
@@ -1950,7 +1950,7 @@ today: Standard in every Buffalo house and in the chains that copied them. *Trad
 - kin → sauce-on-the-side (fry): The argument about whether this step is compulsory.
 - kin → anchor-bar (place): States the rule in its own words: sauce after the fryer, never before.
 - kin → wet-and-dry (term): The two things the bowl can hold — a liquid or a dust.
-- kin → soy-garlic-sauce (sauce): Brushed on instead, by shops that will not risk the crust in a bowl.
+- kin → soy-garlic-sauce (sauce): Brushed on instead, by shops that keep the crust out of the bowl.
 - kin → wing-basket (dish): Where the bowl empties, residue and all.
 sources: s:wp-buffalo-wing — Buffalo wing; s:wp-anchor-bar — Anchor Bar; s:wp-bonchon-chicken — Bonchon Chicken
 provenance default: cited · confidence: high · needs_verification: False · updated: 2026-09-16
@@ -2132,7 +2132,7 @@ story: Manhattan does not have a wing style of its own. What it has is bars that
 
 The ownership is on the record where it matters: NYC Tourism, the city's own visitor bureau, describes it as female-owned and "one of the city's few women-owned sports bars." Neither that listing nor any other page read here names the owner.
 
-The all-you-can-eat wing night is the room's best-known offer and the least stable fact about it. NYC Tourism puts it on Monday nights. A local listings site writing in June 2026 warns the other way: "The all-you-can-eat wings deal has come and gone over the years — check whether it's running before counting on it." Both are in the record; a reader crossing town on a Monday should ring first.
+The all-you-can-eat wing night is the room's best-known offer and the least stable fact about it. NYC Tourism puts it on Monday nights. A local listings site writing in June 2026 says the deal "has come and gone over the years." Both are in the record.
 how: Fried and sauced in the Buffalo manner, served with the game. Time Out's phrase for the kitchen is "greasy pub grub like wings and burgers," which is the compliment a sports bar is fishing for.
 today: Open seven days as of September 2026. Closing times run late and disagree between sources: Time Out's listing runs 1am Sunday and Monday to 4am Friday and Saturday, while a 2026 listings page puts weeknights nearer midnight and says game days run longer.
 address: 212 West 79th Street, New York, NY, 10024
@@ -2386,13 +2386,13 @@ id: duffs-famous-wings
 aliases: Duff's · Duff's Sheridan Drive
 facets: state=NY · status=open · founded=1946 · cooked=double-fried · styles=buffalo
 region: Western New York
-what: A wing house at Sheridan Drive and Millersport Highway in Amherst, north of Buffalo, open under that corner since 1946 and selling wings since 1969. Eight heat levels run from mild to death, and the house warns at every level that its scale runs hotter than the word suggests. Buffalo's long argument over who started the wing puts Duff's on the other side of it from the Anchor Bar.
+what: A wing house at Sheridan Drive and Millersport Highway in Amherst, north of Buffalo, open under that corner since 1946 and selling wings since 1969. Eight heat levels run from mild to death, and the house says at every level that its scale runs hotter than the word suggests. Buffalo's long argument over who started the wing puts Duff's on the other side of it from the Anchor Bar.
 story: Louise Duffney opened a corner gin mill at Sheridan Drive and Millersport Highway in 1946. The house dates its first wings to 1969: "It was in 1969 that the local tavern known simply as Duff's served up their first batch of chicken wings. Selling nearly 20 pounds of wings a week." Around 1985 the sign caught up with the trade and the name became Duff's Famous Wings.
 
 That 1969 date does work in the origin argument. The Anchor Bar dates the Buffalo wing to 4 March 1964, but a local newspaper piece about the Anchor Bar in 1969 does not mention wings, and Duff's started selling them across town that same year.
 
 The heat scale is the other thing people know. Visit Buffalo puts it plainly: "Order the medium sauce and you'll receive hot wings. Order hot wings, and you might give your tongue first-degree burns." The Buffalo sauce runs at eight levels, mild through death.
-how: Wings arrive fresh, not frozen — the house specifies "roaster sized wings that are delivered daily" — and go out double-fried, sauced in recipes the house dates to 1969. Heat is picked at the order, and the printed warning does the rest.
+how: Wings arrive fresh, not frozen — the house specifies "roaster sized wings that are delivered daily" — and go out double-fried, sauced in recipes the house dates to 1969. Heat is picked at the order, against the house's printed scale.
 today: The Sheridan Drive room still trades on its original corner. Wikipedia counts five Buffalo-area rooms, one in Rochester, one in Southlake, Texas, and three around Toronto; the company's own site lists ten across New York, Texas, Florida and Kentucky as of September 2026. A version of the wings went into Ralph Wilson Stadium in 2014 under a deal with the Buffalo Bills.
 address: 3651 Sheridan Drive, Amherst, NY, 14226
 geo: 42.9791498, -78.7983599 (street)
@@ -3706,7 +3706,7 @@ story: The word went to court. Michael Berkheimer ordered boneless wings with pa
 
 Justice Joseph T. Deters wrote for the majority that the label was "merely a description of the cooking style", and that "A diner reading 'boneless wings' on a menu would no more believe that the restaurant was warranting the absence of bones" than believe the item came off a wing. Justice Michael P. Donnelly, dissenting, called that reasoning "utter jabberwocky" and wrote: "The reasonable expectation that a person has when someone sells or serves him or her boneless chicken wings is that the chicken does not have bones in it." He also asked: "Does anyone really believe that the parents in this country who feed their young children boneless wings or chicken tenders or chicken nuggets or chicken fingers expect bones to be in the chicken? Of course they don't."
 
-The holding is Ohio's and it is about negligence, not about menus: it decides who bears a risk, not what a word ought to mean. Four justices and three justices read the same two words differently, in writing, and both readings are on the record.
+The holding is Ohio's and it is about negligence, not about menus: it decides liability, not what a word ought to mean. Four justices and three justices read the same two words differently, in writing, and both readings are on the record.
 how: Ordered the way a bone-in wing is — count, sauce, dip — and eaten with fingers or a fork, which is the point people who order them make. They come in pieces of roughly even size, so a twenty-piece boneless and a twenty-piece bone-in are not the same amount of food.
 - kin → boneless-wings (dish): The dish this word names, and where the eating is described.
 - kin → wing (term): The word it borrows, which is the whole dispute.
@@ -3775,7 +3775,7 @@ root: extra (Latin extra 'outside, beyond') + crispy (Old English crisp, from La
 facets: letter=E · part_of_speech=phrase
 region: The United States
 what: An order for more time in the oil. Not a flavour, not an upcharge in most places: a request that the wing stay down until the skin goes hard and the colour goes past golden. Kitchens read it as a range, which is why the same words get you different wings at two counters a block apart.
-how: A cook answers it three ways — leave them longer in one fry, pull the basket up and drop it back for a second hit, or run the whole order through a proper double fry. Ordering it costs minutes, so a busy kitchen will sometimes decline. Ask for it and for sauce on the side and the crust survives the drive home; ask for it and a heavy toss and you have undone it.
+how: A cook answers it three ways — leave them longer in one fry, pull the basket up and drop it back for a second hit, or run the whole order through a proper double fry. Ordering it costs minutes, so a busy kitchen will sometimes decline. Extra crispy with sauce on the side keeps its crust on the drive home; extra crispy with a heavy toss loses it.
 - kin → double-fry (fry): The technique that delivers what the phrase asks for, when a kitchen has time for it.
 - kin → deep-fryer (fry): The machine the instruction is aimed at.
 - kin → naked (term): The other instruction a counter takes about texture, this one about coating.
@@ -3793,7 +3793,7 @@ aliases: pointer · flipper
 root: flap (verb) + -er, the agent suffix — the part that does the flapping; pointer is built the same way off point · Two agent nouns for one piece, each naming a different property: flapper names what it did on the bird, pointer names its shape on the plate. Wikipedia's Buffalo wing article lists them together, "flapper or pointer". *Inference —* nobody arbitrates between them because the piece is rarely sold, so neither word has to win.
 facets: letter=F · part_of_speech=noun
 region: The United States
-what: Cook's name for the wing tip: the pointed third segment, the one that carried the flight feathers. Skin and cartilage over two thin bones. It is the piece that gets thrown in the stock bucket, which is why most people who eat wings weekly have never heard the word.
+what: Cook's name for the wing tip, the pointed third segment, the one that carried the flight feathers. Skin and cartilage over two thin bones. It is the piece that gets thrown in the stock bucket, which is why most people who eat wings weekly have never heard the word.
 how: Said in a kitchen, not at a table. A cook breaking cases says flapper; the same cook writes 'tips' on the stock log.
 - kin → wing-tip (term): The same piece under the butcher's name, and the one a label prints.
 - kin → wing (term): Its third segment, counted by anatomy and not by the menu.
@@ -4009,7 +4009,7 @@ facets: letter=W · part_of_speech=noun
 region: The United States
 what: A weekly price special on wings, usually sold by the piece and usually paired with a drink minimum. The deal is the draw; the pitcher is the margin.
 how: Which night? No single one owns it. Buffalo Wing Guide, which keeps a running list of western New York specials, files them under Monday through Sunday plus Every Day — every weekday carries some. A bar-marketing write-up describes the pull the other way round, saying wing night is what "makes a bar busy on Monday or Tuesday night". So the answer is that wing night lands where the week is slow, and the name it gets depends on which letter it can rhyme with.
-today: Buffalo Wing Guide's 2026 list warns that "all wing specials and pricing are subject to change. Please call bar or restaurant to verify accuracy" — which is the state of every posted wing price after three years of wing costs moving.
+today: Buffalo Wing Guide's 2026 list says "all wing specials and pricing are subject to change" — which is the state of every posted wing price after three years of wing costs moving.
 - kin → the-pitcher (dish): What the special is really selling; the wings are priced to move it.
 - kin → wing-basket (dish): The portion a wing night is counted in.
 - kin → the-price-of-a-wing (story): Why a per-piece special is a harder promise some years than others.
@@ -4093,7 +4093,7 @@ id: hot-sauce-labels
 aliases: hot sauce bottle art · pepper sauce labels
 facets: kind=print
 region: The United States
-what: A hot sauce label sells one thing before it sells any other: how much it will hurt. The genre has a settled vocabulary — devils, flames, skulls, warning text set like a hazard placard, a name that is a dare, and often a number. Beneath the artwork the same panel carries what federal law requires, including an ingredient list in descending order by weight, which is why this site can read a bottle's ingredient rank off a photograph of its back. The front is a promise. The back is a fact.
+what: A hot sauce label sells one thing before it sells any other: how much it will hurt. The genre has a settled vocabulary — devils, flames, skulls, lettering set like a hazard placard, a name that is a dare, and often a number. Beneath the artwork the same panel carries what federal law requires, including an ingredient list in descending order by weight, which is why this site can read a bottle's ingredient rank off a photograph of its back. The front is a promise. The back is a fact.
 - kin → franks-redhot (sauce): The cayenne sauce the Buffalo bowl is built on; its 1965 label survives as a freely licensed image.
 - kin → crystal-hot-sauce (sauce): The other bottle that turns up in a Buffalo bowl, with a label that has barely moved.
 - kin → buffalo-sauce (sauce): What most of these bottles end up inside, once butter is melted into them.

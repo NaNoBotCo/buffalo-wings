@@ -60,7 +60,7 @@
   },
   {
    "to": "soy-garlic-sauce",
-   "as": "Brushed on instead, by shops that will not risk the crust in a bowl.",
+   "as": "Brushed on instead, by shops that keep the crust out of the bowl.",
    "rel": "contrast"
   },
   {
@@ -160,7 +160,7 @@
    "to": "soy-garlic-sauce",
    "type": "sauce",
    "name": "Soy garlic sauce",
-   "as": "Brushed on instead, by shops that will not risk the crust in a bowl.",
+   "as": "Brushed on instead, by shops that keep the crust out of the bowl.",
    "rel": "contrast"
   },
   {
